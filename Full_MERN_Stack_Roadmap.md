@@ -22,10 +22,6 @@
 
 - How the internet works (HTTP, request/response)
 
-👉 Task:
-
-- Draw a diagram of how MERN apps work
-
 ---
 
 ### **Day 2: Environment Setup**
@@ -38,17 +34,13 @@
   
   - Git
 
+  - MongoDB
+
 - Learn:
   
   - Terminal basics (cd, mkdir, ls)
   
   - VS Code extensions (e.g., Prettier, Live Server)
-
-👉 Task:
-
-- Create your first project folder
-
-- Run a simple Node command (`node -v`)
 
 ---
 
@@ -56,19 +48,13 @@
 
 - What is version control
 
-- Git commands:
-  
-  - init, add, commit, status, log
-
 - Create GitHub account:
   
   - GitHub
 
-👉 Task:
-
-- Initialize a repo
-
-- Make 3 commits
+- Git commands:
+  
+  - init, add, commit, status, log
 
 ---
 
@@ -86,12 +72,6 @@
 
 - Understand README.md
 
-👉 Task:
-
-- Upload your project
-
-- Write a README file
-
 ---
 
 ## Week 2: HTML
@@ -104,9 +84,9 @@
 
 - Headings, paragraphs
 
-👉 Task:
+- Text formatting: **bold**, *italic*, <u>underline</u>
 
-- Create a simple personal page
+- Line breaks and horizontal rules
 
 ---
 
@@ -116,9 +96,9 @@
 
 - Ordered & unordered lists
 
-👉 Task:
+- `<span>`, `<div>`
 
-- Build a “favorite things” page
+- Tables: `<table>`, `<tr>`, `<td>`, `<th>`
 
 ---
 
@@ -126,81 +106,99 @@
 
 - Inputs (text, email, password)
 
+- Textarea
+
+- Checkbox
+
+- Radio buttons
+
+- Select dropdown
+
 - Buttons
 
 - Form submission basics
-
-👉 Task:
-
-- Create a signup form
 
 ---
 
 ### **Day 4: Semantic HTML**
 
-- header, footer, section, article
+- header, footer, section
 
-- Accessibility basics
+#### **Project:**
+- **Complete User Authentication Flow**: Build a multi-page user authentication system including:
+  - Landing page with semantic header, main content sections, and footer
+  - Signup page with registration form using semantic HTML5 elements
+  - Login page with proper semantic structure and accessibility
+  - Welcome dashboard page after successful authentication
 
-👉 Task:
-
-- Rebuild your page using semantic tags
 
 ---
 
 ## Week 3: CSS + Bootstrap
 
-### **Day 1: CSS Basics**
+### **Day 1: CSS Fundamentals**
 
-- Selectors
+- CSS syntax and rule structure
+- Selectors (element, class, ID, attribute, pseudo-classes)
+- Colors, fonts, and text properties
+- Inline, internal, and external CSS
+- Basic styling (backgrounds, borders, shadows)
 
-- Colors, fonts
-
-- Inline vs external CSS
-
-👉 Task:
-
-- Style your HTML page
 
 ---
 
-### **Day 2: Box Model + Layout**
+### **Day 2: CSS Layout & Positioning**
 
-- Margin, padding, border
+- Box model (margin, padding, border, content)
+- Display properties (block, inline, inline-block, none)
+- Positioning (static, relative, absolute, fixed, sticky)
+- Flexbox fundamentals (container, items, direction, wrap)
+- CSS Grid basics
+- Media queries and responsive design
+- Z-index and stacking context
 
-- Display (block, inline)
-
-- Flexbox basics
-
-👉 Task:
-
-- Build a simple layout (navbar + content)
-
----
-
-### **Day 3: Responsive Design**
-
-- Media queries
-
-- Mobile-first design
-
-👉 Task:
-
-- Make your site mobile-friendly
 
 ---
 
-### **Day 4: Bootstrap**
+### **Day 3: Bootstrap Introduction & Grid**
 
-- Install/use Bootstrap
+- Bootstrap installation (CDN)
+- Bootstrap utility classes
+- Responsive breakpoints and containers
+- Grid system (rows, columns, offsets)
+- Flexbox utilities
+- Responsive design with Bootstrap classes
+- Basic Bootstrap components overview
 
-- Grid system
 
-- Components (buttons, cards, navbar)
+---
 
-👉 Task:
+### **Day 4: Bootstrap Project**
 
-- Rebuild your page using Bootstrap
+**Project: Responsive Portfolio Website**
+
+Build a complete responsive portfolio website using Bootstrap that showcases your HTML, CSS, and Bootstrap skills learned throughout the week.
+
+**Project Requirements:**
+- Create a responsive navigation bar with mobile menu toggle
+- Design a hero section with call-to-action buttons
+- Build an "About Me" section with cards and badges
+- Create a "Skills" section using progress bars and badges
+- Design a "Projects" gallery using cards and modals
+- Add a "Contact" section with a functional form
+- Implement smooth scrolling navigation
+- Add tooltips and popovers for enhanced UX
+- Ensure full responsiveness across all device sizes
+- Include custom CSS overrides for personal branding
+
+**Deliverables:**
+- Fully functional portfolio website
+- Clean, semantic HTML5 structure
+- Responsive Bootstrap grid layout
+- Interactive components (modals, tooltips, etc.)
+- Custom CSS styling for unique design
+- Mobile-first responsive design
+
 
 ---
 
@@ -212,11 +210,7 @@
 
 - Data types
 
-- Operators
-
-👉 Task:
-
-- Write simple scripts in browser console
+- Operators: `+`, `-`, `*`, `/`, `%`, `==`, `===`, `!=`, `!==`, `>`, `<`, `>=`, `<=`, `&&`, `||`, `!`, `++`, `--`, `?:`
 
 ---
 
@@ -228,21 +222,15 @@
 
 - switch
 
-👉 Task:
-
-- Build a small calculator (basic logic)
 
 ---
 
 ### **Day 3: Arrays + Objects**
 
-- Arrays methods (map, push)
+- Arrays methods (map, push, slice, splice, etc.)
 
-- Objects
+- Objects & JSON
 
-👉 Task:
-
-- Create a list app (console-based)
 
 ---
 
@@ -254,9 +242,6 @@
 
 - Events (click, input)
 
-👉 Task:
-
-- Make a button that changes text on click
 
 ---
 
@@ -274,27 +259,16 @@
 
 - Template literals
 
-👉 Task:
-
-- Rewrite old JS code using ES6
-
----
-
-### **Day 2: Advanced ES6**
-
 - Destructuring (arrays & objects)
 
 - Spread & rest operators
 
 - Default parameters
 
-👉 Task:
-
-- Practice transforming objects/arrays
 
 ---
 
-### **Day 3: Asynchronous JavaScript**
+### **Day 2: Asynchronous JavaScript**
 
 - What is async programming
 
@@ -302,29 +276,14 @@
 
 - Promises
 
-👉 Task:
-
-- Create a fake async function (setTimeout + Promise)
-
----
-
-### **Day 4: Async/Await + Fetch API**
-
 - async/await
 
 - Fetch API basics
 
-👉 Task:
-
-- Fetch data from a public API (e.g. JSONPlaceholder)
-
-- Log results to console
 
 ---
 
-## Week 6: DOM + Mini Projects + React Intro
-
-### **Day 1: Advanced DOM Manipulation**
+### **Day 3: Advanced DOM Manipulation**
 
 - Create elements dynamically
 
@@ -332,13 +291,10 @@
 
 - Event delegation
 
-👉 Task:
-
-- Build a dynamic list (add/remove items)
 
 ---
 
-### **Day 2: Mini Project (Vanilla JS)**
+### **Day 4: Mini Project (Vanilla JS)**
 
 👉 Build:
 
@@ -354,7 +310,9 @@ Features:
 
 ---
 
-### **Day 3: React Introduction**
+## Week 6: React Fundamentals
+
+### **Day 1: React Introduction**
 
 - What is React
 
@@ -362,17 +320,16 @@ Features:
 
 - Virtual DOM concept
 
-👉 Task:
-
 - Install React using:
   
   - Vite or Create React App
 
 - Run your first React app
 
+
 ---
 
-### **Day 4: JSX + Components**
+### **Day 2: JSX + Components**
 
 - JSX syntax
 
@@ -380,39 +337,66 @@ Features:
 
 - Props
 
-👉 Task:
-
 - Create:
   
   - Header component
   
   - Footer component
 
+
 ---
 
-## Week 7: React Core + API Integration
-
-### **Day 1: State + Events**
+### **Day 3: State + Events**
 
 - useState hook
 
 - Handling events
 
-👉 Task:
+- useEffect hook (for side effects)
 
-- Counter app (increment/decrement)
+- zustand (for state management)
+
+- useRef hook (for DOM references)
+
+- Custom hooks basics
+
 
 ---
 
-### **Day 2: Lists + Conditional Rendering**
+### **Day 4: Lists + Conditional Rendering**
 
 - Rendering lists with `.map()`
 
 - Conditional UI
 
-👉 Task:
+- Mock data concept
 
-- Display dynamic list from array
+
+---
+
+## Week 7: React Core + API Integration
+
+### **Day 1: React Router**
+
+- Install react-router-dom
+
+- Basic routing (Route, Link, Navigate)
+
+- Create multiple pages
+
+- Protected routes basics
+
+
+---
+
+### **Day 2: Forms + Controlled Components**
+
+- Form handling in React
+
+- Controlled vs uncontrolled components
+
+- Form validation
+
 
 ---
 
@@ -422,31 +406,44 @@ Features:
 
 - Fetching APIs in React
 
-👉 Task:
+- axios
 
-- Fetch users/posts from API and display
 
 ---
 
 ### **Day 4: Mini Project (React App)**
 
-👉 Build:
+Build:
 
-- React To-Do App (upgrade previous one)
+- Portfolio Website
 
 Features:
 
-- Add/delete tasks
+- Personal introduction
 
-- Store in state
+- Projects showcase
 
-- Optional: localStorage
+- Skills section
+
+- Contact form
+
+- Multiple pages with routing
 
 ---
 
 ## Week 8: Backend + Database (MongoDB)
 
-### **Day 1: Node.js Basics**
+---
+
+### **Day 1: MongoDB Basics**
+
+- What is MongoDB
+
+- Collections & documents
+
+- Create a database and collection (using mongosh)
+
+### **Day 2: Node.js Basics and Mongoose**
 
 - What is Node.js
 
@@ -454,19 +451,18 @@ Features:
 
 - npm basics
 
-👉 Task:
+- mongoose
 
-- Create a simple Node script
 
 ---
 
-### **Day 2: Express.js**
+### **Day 3: Express.js**
 
 - What is Express.js
 
-- Routing (GET, POST)
+- server creation
 
-👉 Task:
+- Routing (GET, POST, PUT, DELETE)
 
 - Create a basic server
 
@@ -478,22 +474,6 @@ Features:
 
 ---
 
-### **Day 3: MongoDB Basics**
-
-- What is MongoDB
-
-- Collections & documents
-
-👉 Task:
-
-- Install MongoDB locally OR use:
-  
-  - MongoDB Atlas
-
-- Create a database and collection
-
----
-
 ### **Day 4: Connect Backend to Database**
 
 - Install mongoose
@@ -502,13 +482,9 @@ Features:
 
 - Create schema & model
 
-👉 Task:
-
 - Build simple API:
   
-  - Add user
-  
-  - Get users
+- CRUD operation
 
 ---
 
@@ -528,9 +504,13 @@ Features:
   
   - models/
 
-- MVC pattern basics
+  - utils/
 
-👉 Task:
+  - config/
+
+  - middleware/
+
+- MVC pattern basics
 
 - Create a clean backend folder structure using:
   
@@ -544,15 +524,14 @@ Features:
 
 - RESTful routes:
   
-  - GET, POST, PUT, DELETE
+- GET, POST, PUT, DELETE
 
-- Status codes (200, 404, 500)
+- Status codes (200, 404, 500, etc.)
 
-👉 Task:
 
 - Build CRUD API:
   
-  - Create item
+- Create item
   
   - Get items
   
@@ -572,7 +551,6 @@ Features:
   
   - Error handler
 
-👉 Task:
 
 - Create:
   
@@ -590,7 +568,6 @@ Features:
 
 - Secure sensitive data
 
-👉 Task:
 
 - Store DB URI & PORT in env variables
 
@@ -604,11 +581,10 @@ Features:
 
 - Password hashing
 
-👉 Tools:
 
 - bcryptjs
 
-👉 Task:
+
 
 - Hash user password before saving
 
@@ -620,11 +596,11 @@ Features:
 
 - Token-based authentication
 
-👉 Tool:
 
 - jsonwebtoken
 
-👉 Task:
+
+
 
 - Generate token on login
 
@@ -638,7 +614,6 @@ Features:
 
 - Use fetch/axios
 
-👉 Task:
 
 - Login/register UI connected to backend
 
@@ -650,7 +625,6 @@ Features:
 
 - Store token (localStorage)
 
-👉 Task:
 
 - Build protected dashboard page
 
@@ -664,7 +638,6 @@ Features:
 
 - Injection attacks
 
-👉 Task:
 
 - Learn how unsafe input affects apps
 
@@ -678,7 +651,6 @@ Features:
   
   - cors
 
-👉 Task:
 
 - Secure your Express app
 
@@ -688,11 +660,10 @@ Features:
 
 - Validate user input
 
-👉 Tool:
 
 - express-validator
 
-👉 Task:
+
 
 - Validate signup form (email/password)
 
@@ -702,11 +673,10 @@ Features:
 
 - Prevent abuse
 
-👉 Tool:
 
 - express-rate-limit
 
-👉 Task:
+
 
 - Limit login attempts
 
@@ -728,8 +698,6 @@ Features:
 
 - Job Portal
 
-👉 Task:
-
 - Define:
   
   - Features
@@ -748,7 +716,6 @@ Features:
   
   - CRUD routes
 
-👉 Task:
 
 - Test with Postman
 
@@ -760,7 +727,6 @@ Features:
   
   - React
 
-👉 Task:
 
 - Pages:
   
@@ -782,7 +748,6 @@ Features:
   
   - Vercel
 
-👉 Task:
 
 - Make your app live
 
