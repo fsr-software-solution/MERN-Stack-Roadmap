@@ -429,6 +429,8 @@ Features:
 
 - Multiple pages with routing
 
+- Deploy to Vercel/Netlify
+
 ---
 
 ## Week 8: Backend + Database (MongoDB)
@@ -476,13 +478,11 @@ Features:
 
 ### **Day 4: Connect Backend to Database**
 
-- Install mongoose
-
 - Connect Node + MongoDB
 
 - Create schema & model
 
-- Build simple API:
+- Build simple model and API:
   
 - CRUD operation
 
@@ -512,11 +512,9 @@ Features:
 
 - MVC pattern basics
 
-- Create a clean backend folder structure using:
-  
-  - Node.js
-  
-  - Express.js
+- Use `.env` file
+
+- Install dotenv
 
 ---
 
@@ -531,7 +529,7 @@ Features:
 
 - Build CRUD API:
   
-- Create item
+  - Create item
   
   - Get items
   
@@ -551,206 +549,101 @@ Features:
   
   - Error handler
 
+- helmet
 
-- Create:
-  
-  - Custom logger middleware
-  
-  - Error handling middleware
+- cors
 
 ---
 
-### **Day 4: Environment + Config**
+### **Day 4: Simple CRUD Mini Project**
 
-- Use `.env` file
+- Build a simple Blog CRUD API:
 
-- Install dotenv
+- Create a "Blog Posts" API
 
-- Secure sensitive data
+- Create a "Users" API
 
+- Create a "Comments" API
 
-- Store DB URI & PORT in env variables
+- Blog Post model should include:
+  - title (string)
+  - content (string)
+  - author (ref to User)
+  - tags (array of strings)
+  - createdAt (date)
+  - updatedAt (date)
+
+- User model should include:
+  - username (string)
+  - email (string)
+  - password (hashed string)
+  - bio (string)
+  - createdAt (date)
+
+- Comment model should include:
+  - content (string)
+  - author (ref to User)
+  - post (ref to Blog Post)
+  - createdAt (date)
+
+- Test all endpoints with Postman/Thunder Client
 
 ---
 
 ## Week 10: Authentication + Full Integration
 
-### **Day 1: Authentication Basics**
+### **Day 1: Authentication & JWT**
 
 - What is authentication vs authorization
 
-- Password hashing
-
-
-- bcryptjs
-
-
-
-- Hash user password before saving
-
----
-
-### **Day 2: JWT Authentication**
+- Hash user password before saving by using bcryptjs
 
 - What is JWT
 
 - Token-based authentication
 
-
-- jsonwebtoken
-
-
-
-
 - Generate token on login
 
-- Protect routes
+- Protect routes with middleware
 
 ---
 
-### **Day 3: Connect Frontend + Backend**
+### **Day 2: Connect Frontend + Backend**
 
 - Connect React to API
 
-- Use fetch/axios
-
+- Use axios
 
 - Login/register UI connected to backend
 
 ---
 
-### **Day 4: Full Auth Flow**
+### **Day 3: Full Auth Flow (Blog App)**
 
-- Signup → Login → Dashboard
+- Signup → Login → Blog Dashboard
 
 - Store token (localStorage)
 
+- Build protected blog dashboard page
 
-- Build protected dashboard page
-
----
-
-## Week 11: Web Security + Best Practices
-
-### **Day 1: Common Attacks**
-
-- XSS (Cross-Site Scripting)
-
-- Injection attacks
-
-
-- Learn how unsafe input affects apps
+- Create/edit/delete blog posts/comments only when logged in
 
 ---
 
-### **Day 2: Security Middleware**
+### **Day 4: Deployment**
 
-- Use:
-  
-  - helmet
-  
-  - cors
+- Deploy frontend to Vercel/Netlify
 
+- Deploy backend to Render/Railway
 
-- Secure your Express app
+- Connect frontend to deployed backend API
 
----
+- Set up MongoDB Atlas cluster
 
-### **Day 3: Validation + Sanitization**
+- Get connection string from Atlas
 
-- Validate user input
-
-
-- express-validator
-
-
-
-- Validate signup form (email/password)
+- Set up environment variables for production
 
 ---
 
-### **Day 4: Rate Limiting + Best Practices**
-
-- Prevent abuse
-
-
-- express-rate-limit
-
-
-
-- Limit login attempts
-
----
-
-## Week 12: Final Project (Full MERN App)
-
-### **Day 1: Project Planning**
-
-👉 Choose a project:
-
-- Task Manager
-
-- Blog App
-
-- E-commerce (basic)
-
-- Social app (simple)
-
-- Job Portal
-
-- Define:
-  
-  - Features
-  
-  - Pages
-  
-  - Database schema
-
----
-
-### **Day 2: Backend Implementation**
-
-- Build full API:
-  
-  - Auth routes
-  
-  - CRUD routes
-
-
-- Test with Postman
-
----
-
-### **Day 3: Frontend Implementation**
-
-- Build UI using:
-  
-  - React
-
-
-- Pages:
-  
-  - Login
-  
-  - Register
-  
-  - Dashboard
-
----
-
-### **Day 4: Deployment + Polish 🚀**
-
-- Deploy backend:
-  
-  - Render or Railway
-
-- Deploy frontend:
-  
-  - Vercel
-
-
-- Make your app live
-
-- Share GitHub repo
-
----
+## Week 11 & 12: Final Project - End-to-End Build Your Own App from Scratch
