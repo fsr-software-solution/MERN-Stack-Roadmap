@@ -2,11 +2,11 @@
 
 ---
 
-# Month 1: Foundations (Weeks 1–4)
+## Month 1: Foundations (Weeks 1–4)
 
-## Week 1: Introduction + Setup + Git
+### Week 1: Introduction + Setup + Git
 
-### **Day 1: Web Basics + MERN Overview**
+#### **Day 1: Web Basics + MERN Overview**
 
 - What is web development (frontend vs backend)
 
@@ -24,7 +24,7 @@
 
 ---
 
-### **Day 2: Environment Setup**
+#### **Day 2: Environment Setup**
 
 - Install:
   
@@ -44,7 +44,7 @@
 
 ---
 
-### **Day 3: Git Basics**
+#### **Day 3: Git Basics**
 
 - What is version control
 
@@ -58,7 +58,7 @@
 
 ---
 
-### **Day 4: GitHub + Practice**
+#### **Day 4: GitHub + Practice**
 
 - Push code to GitHub
 
@@ -74,9 +74,9 @@
 
 ---
 
-## Week 2: HTML
+### Week 2: HTML
 
-### **Day 1: HTML Basics**
+#### **Day 1: HTML Basics**
 
 - Structure of HTML page
 
@@ -90,7 +90,7 @@
 
 ---
 
-### **Day 2: Links, Images, Lists**
+#### **Day 2: Links, Images, Lists**
 
 - `<a>`, `<img>`
 
@@ -102,7 +102,7 @@
 
 ---
 
-### **Day 3: Forms**
+#### **Day 3: Forms**
 
 - Inputs (text, email, password)
 
@@ -120,11 +120,11 @@
 
 ---
 
-### **Day 4: Semantic HTML**
+#### **Day 4: Semantic HTML**
 
 - header, footer, section
 
-#### **Project:**
+##### **Project:**
 - **Complete User Authentication Flow**: Build a multi-page user authentication system including:
   - Landing page with semantic header, main content sections, and footer
   - Signup page with registration form using semantic HTML5 elements
@@ -134,9 +134,9 @@
 
 ---
 
-## Week 3: CSS + Bootstrap
+### Week 3: CSS + Bootstrap
 
-### **Day 1: CSS Fundamentals**
+#### **Day 1: CSS Fundamentals**
 
 - CSS syntax and rule structure
 - Selectors (element, class, ID, attribute, pseudo-classes)
@@ -147,7 +147,7 @@
 
 ---
 
-### **Day 2: CSS Layout & Positioning**
+#### **Day 2: CSS Layout & Positioning**
 
 - Box model (margin, padding, border, content)
 - Display properties (block, inline, inline-block, none)
@@ -160,7 +160,7 @@
 
 ---
 
-### **Day 3: Bootstrap Introduction & Grid**
+#### **Day 3: Bootstrap Introduction & Grid**
 
 - Bootstrap installation (CDN)
 - Bootstrap utility classes
@@ -173,7 +173,7 @@
 
 ---
 
-### **Day 4: Bootstrap Project**
+#### **Day 4: Bootstrap Project**
 
 **Project: Responsive Portfolio Website**
 
@@ -202,9 +202,9 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-## Week 4: JavaScript (Part 1)
+### Week 4: JavaScript (Part 1)
 
-### **Day 1: JavaScript Basics**
+#### **Day 1: JavaScript Basics**
 
 - Variables (let, const)
 
@@ -214,7 +214,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 2: Functions + Conditions**
+#### **Day 2: Functions + Conditions**
 
 - Functions
 
@@ -225,7 +225,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 3: Arrays + Objects**
+#### **Day 3: Arrays + Objects**
 
 - Arrays methods (map, push, slice, splice, etc.)
 
@@ -234,7 +234,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 4: DOM Basics**
+#### **Day 4: DOM Basics**
 
 - What is DOM
 
@@ -245,13 +245,13 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-# Month 2: JavaScript → React → Backend Basics
+## Month 2: JavaScript → React → Backend Basics
 
 ---
 
-## Week 5: Advanced JavaScript + ES6
+### Week 5: Advanced JavaScript + ES6
 
-### **Day 1: ES6 Fundamentals**
+#### **Day 1: ES6 Fundamentals**
 
 - let vs const vs var (deep understanding)
 
@@ -268,7 +268,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 2: Asynchronous JavaScript**
+#### **Day 2: Asynchronous JavaScript**
 
 - What is async programming
 
@@ -283,7 +283,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 3: Advanced DOM Manipulation**
+#### **Day 3: Advanced DOM Manipulation**
 
 - Create elements dynamically
 
@@ -294,7 +294,7 @@ Build a complete responsive portfolio website using Bootstrap that showcases you
 
 ---
 
-### **Day 4: Mini Project (Vanilla JS)**
+#### **Day 4: Mini Project (Vanilla JS)**
 
 👉 Build:
 
@@ -310,9 +310,9 @@ Features:
 
 ---
 
-## Week 6: React Fundamentals
+### Week 6: React Fundamentals
 
-### **Day 1: React Introduction**
+#### **Day 1: React Introduction**
 
 - What is React
 
@@ -329,7 +329,7 @@ Features:
 
 ---
 
-### **Day 2: JSX + Components**
+#### **Day 2: JSX + Components**
 
 - JSX syntax
 
@@ -346,7 +346,7 @@ Features:
 
 ---
 
-### **Day 3: State + Events**
+#### **Day 3: State + Events**
 
 - useState hook
 
@@ -363,7 +363,7 @@ Features:
 
 ---
 
-### **Day 4: Lists + Conditional Rendering**
+#### **Day 4: Lists + Conditional Rendering**
 
 - Rendering lists with `.map()`
 
@@ -374,9 +374,9 @@ Features:
 
 ---
 
-## Week 7: React Core + API Integration
+### Week 7: React Core + API Integration
 
-### **Day 1: React Router**
+#### **Day 1: React Router**
 
 - Install react-router-dom
 
@@ -389,7 +389,7 @@ Features:
 
 ---
 
-### **Day 2: Forms + Controlled Components**
+#### **Day 2: Forms + Controlled Components**
 
 - Form handling in React
 
@@ -400,7 +400,7 @@ Features:
 
 ---
 
-### **Day 3: useEffect + API Calls**
+#### **Day 3: useEffect + API Calls**
 
 - useEffect hook
 
@@ -411,7 +411,7 @@ Features:
 
 ---
 
-### **Day 4: Mini Project (React App)**
+#### **Day 4: Mini Project (React App)**
 
 Build:
 
@@ -433,11 +433,11 @@ Features:
 
 ---
 
-## Week 8: Backend + Database (MongoDB)
+### Week 8: Backend + Database (MongoDB)
 
 ---
 
-### **Day 1: MongoDB Basics**
+#### **Day 1: MongoDB Basics**
 
 - What is MongoDB
 
@@ -445,7 +445,7 @@ Features:
 
 - Create a database and collection (using mongosh)
 
-### **Day 2: Node.js Basics and Mongoose**
+#### **Day 2: Node.js Basics and Mongoose**
 
 - What is Node.js
 
@@ -458,7 +458,7 @@ Features:
 
 ---
 
-### **Day 3: Express.js**
+#### **Day 3: Express.js**
 
 - What is Express.js
 
@@ -476,7 +476,7 @@ Features:
 
 ---
 
-### **Day 4: Connect Backend to Database**
+#### **Day 4: Connect Backend to Database**
 
 - Connect Node + MongoDB
 
@@ -488,13 +488,13 @@ Features:
 
 ---
 
-# Month 3: Full MERN + Security + Final Project
+## Month 3: Full MERN + Security + Final Project
 
 ---
 
-## Week 9: Advanced Backend (Node + Express)
+### Week 9: Advanced Backend (Node + Express)
 
-### **Day 1: Project Setup (Backend Structure)**
+#### **Day 1: Project Setup (Backend Structure)**
 
 - Organize backend:
   
@@ -518,7 +518,7 @@ Features:
 
 ---
 
-### **Day 2: REST API Design**
+#### **Day 2: REST API Design**
 
 - RESTful routes:
   
@@ -539,7 +539,7 @@ Features:
 
 ---
 
-### **Day 3: Middleware**
+#### **Day 3: Middleware**
 
 - What is middleware
 
@@ -555,7 +555,7 @@ Features:
 
 ---
 
-### **Day 4: Simple CRUD Mini Project**
+#### **Day 4: Simple CRUD Mini Project**
 
 - Build a simple Blog CRUD API:
 
@@ -590,9 +590,9 @@ Features:
 
 ---
 
-## Week 10: Authentication + Full Integration
+### Week 10: Authentication + Full Integration
 
-### **Day 1: Authentication & JWT**
+#### **Day 1: Authentication & JWT**
 
 - What is authentication vs authorization
 
@@ -608,7 +608,7 @@ Features:
 
 ---
 
-### **Day 2: Connect Frontend + Backend**
+#### **Day 2: Connect Frontend + Backend**
 
 - Connect React to API
 
@@ -618,7 +618,7 @@ Features:
 
 ---
 
-### **Day 3: Full Auth Flow (Blog App)**
+#### **Day 3: Full Auth Flow (Blog App)**
 
 - Signup → Login → Blog Dashboard
 
@@ -630,7 +630,7 @@ Features:
 
 ---
 
-### **Day 4: Deployment**
+#### **Day 4: Deployment**
 
 - Deploy frontend to Vercel/Netlify
 
@@ -646,4 +646,4 @@ Features:
 
 ---
 
-## Week 11 & 12: Final Project - End-to-End Build Your Own App from Scratch
+### Week 11 & 12: Final Project - End-to-End Build Your Own App from Scratch
