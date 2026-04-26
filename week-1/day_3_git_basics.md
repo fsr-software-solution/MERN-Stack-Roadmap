@@ -308,59 +308,6 @@ You should see something like:
 
 ---
 
-## 🔍 Advanced Git Commands
-
-### `git diff` - View Changes
-
-Shows differences between working directory and staging area:
-
-```bash
-# Show unstaged changes
-git diff
-
-# Show staged changes
-git diff --staged
-
-# Show changes between commits
-git diff HEAD~1 HEAD
-```
-
-### `git rm` - Remove Files
-
-Remove files from Git tracking:
-
-```bash
-# Remove file and delete from disk
-git rm filename.txt
-
-# Remove from Git but keep on disk
-git rm --cached filename.txt
-```
-
-### `git mv` - Move/Rename Files
-
-Rename or move files:
-
-```bash
-git mv oldname.txt newname.txt
-```
-
-### `git restore` - Restore Files
-
-Restore files to previous state:
-
-```bash
-# Restore file to last committed version
-git restore filename.txt
-
-# Restore all files
-git restore .
-
-# Restore staged file
-git restore --staged filename.txt
-```
-
----
 
 ## 🚨 Common Git Problems & Solutions
 

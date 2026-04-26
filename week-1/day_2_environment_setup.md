@@ -28,15 +28,7 @@ Node.js is a JavaScript runtime that allows you to run JavaScript on your comput
    - **Windows**: Run the downloaded `.msi` installer
    - **macOS**: Run the downloaded `.pkg` installer
    - **Linux**: Use your package manager:
-     ```bash
-     # Ubuntu/Debian
-     sudo apt update
-     sudo apt install nodejs npm
-     
-     # Or using NodeSource (recommended)
-     curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
-     sudo apt-get install -y nodejs
-     ```
+ 
 
 3. **Verify Installation:**
    ```bash
@@ -87,6 +79,9 @@ VS Code is a free, powerful code editor from Microsoft with excellent support fo
    - **GitLens** (eamodio.gitlens)
      - Supercharges Git capabilities
      - See who changed what and why
+   - **Image Preview** 
+     - Preview images in VS Code
+     - See who changed what and why   
 
 ### 3. Git
 
@@ -103,11 +98,7 @@ Git is a version control system that tracks changes in your code. It's essential
    - **Windows**: Run the installer, accept default settings
    - **macOS**: Run the installer or use Homebrew: `brew install git`
    - **Linux**: Use your package manager:
-     ```bash
-     sudo apt install git  # Ubuntu/Debian
-     sudo yum install git  # CentOS/RHEL
-     ```
-
+    
 3. **Configure Git:**
    ```bash
    git config --global user.name "Your Name"
@@ -126,7 +117,7 @@ MongoDB is a NoSQL database that stores data in flexible, JSON-like documents.
 
 **Installation Options:**
 
-#### Option 1: Local Installation (Recommended for Learning)
+#### Option 1: Local Installation 
 
 1. **Download MongoDB Community Server:**
    - Visit [mongodb.com/try/download/community](https://www.mongodb.com/try/download/community)
@@ -142,21 +133,7 @@ MongoDB is a NoSQL database that stores data in flexible, JSON-like documents.
    - **macOS**: `brew services start mongodb-community`
    - **Linux**: `sudo systemctl start mongod`
 
-#### Option 2: MongoDB Atlas (Cloud-based)
 
-1. **Sign up for free:**
-   - Visit [cloud.mongodb.com](https://cloud.mongodb.com)
-   - Create a free account
-
-2. **Create a cluster:**
-   - Choose the free M0 tier
-   - Select a cloud provider and region closest to you
-
-3. **Get connection string:**
-   - Click "Connect" → "Connect your application"
-   - Copy the connection string (you'll need this later)
-
----
 
 ## 💻 Terminal Basics
 
@@ -181,13 +158,6 @@ rm filename.txt        # Remove file
 rm -rf folder-name     # Remove folder and all contents (use carefully!)
 ```
 
-**File Content:**
-```bash
-cat filename.txt       # Display file content
-less filename.txt      # View file content (scrollable)
-head filename.txt      # Show first 10 lines
-tail filename.txt      # Show last 10 lines
-```
 
 **Useful Tips:**
 - Use `Tab` to autocomplete file and directory names
@@ -221,15 +191,7 @@ Create a settings file at `~/.vscode/settings.json`:
 }
 ```
 
-### Useful VS Code Shortcuts
 
-- `Ctrl+P` (or `Cmd+P`): Quick file search
-- `Ctrl+Shift+P` (or `Cmd+Shift+P`): Command palette
-- `Ctrl+` (backtick): Toggle terminal
-- `Ctrl+Shift+E` (or `Cmd+Shift+E`): Toggle file explorer
-- `Ctrl+,` (or `Cmd+,`): Open settings
-- `F12`: Go to definition
-- `Shift+F12`: Find all references
 
 ---
 

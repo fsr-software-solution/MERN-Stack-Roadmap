@@ -6,11 +6,21 @@
 
 ### Week 1: Introduction + Setup + Git
 
-#### **Day 1: Web Basics + MERN Overview**
+#### **Day 1: Web Basics, Core Tech & MERN Overview**
 
 - What is web development (frontend vs backend)
 
-- What is the MERN stack:
+- What is the necessity of web development
+
+- How the internet works (HTTP, request/response)
+
+- Include core web technologies:
+  - HTML (Structure)
+  - CSS (Styling)
+  - Bootstrap (Responsive Design)
+  - JavaScript (Interactivity)
+
+- Go to the MERN stack:
   
   - Node.js
   
@@ -20,7 +30,7 @@
   
   - MongoDB
 
-- How the internet works (HTTP, request/response)
+- Basic Setup
 
 ---
 
