@@ -158,4 +158,4 @@ This is a living roadmap. Contributions, suggestions, and improvements are welco
 
 **🔥 Ready to start your full-stack development journey? Let's build something amazing together!**
 
-*Last updated: April 2026*
+*Last updated: October 2025*
